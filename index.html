@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth scroll-pt-24">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Project</title>
+    <link href="css/output.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="font-sans text-brandDark antialiased overflow-x-hidden">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center max-w-7xl">
+
+            <a href="#home" class="text-3xl text-brandLightGray font-light tracking-wide">
+                Ninestars
+            </a>
+
+            <nav class="hidden md:flex items-center space-x-8 text-[15px] font-medium text-brandLightGray">
+                <a href="#home" class="hover:text-brandOrange transition-colors">Home</a>
+                <a href="#about" class="hover:text-brandOrange transition-colors">About Us</a>
+                <a href="#services" class="hover:text-brandOrange transition-colors">Services</a>
+                <a href="#portfolio" class="hover:text-brandOrange transition-colors">Portfolio</a>
+                <a href="#team" class="hover:text-brandOrange transition-colors">Team</a>
+
+                <div class="relative">
+                    <button id="dropdownBtn"
+                        class="flex items-center hover:text-brandOrange transition-colors focus:outline-none cursor-pointer text-brandDark">
+                        Drop Down
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+
+                    <div id="dropdownMenu"
+                        class="absolute top-full left-0 mt-4 w-48 bg-white shadow-lg border border-gray-100 rounded-md py-2 opacity-0 invisible transition-all duration-300 transform -translate-y-2 z-50">
+                        <a href="#"
+                            class="block px-4 py-2 text-sm text-brandDark hover:text-brandOrange hover:bg-gray-50">Drop
+                            Down 1</a>
+
+                        <div class="relative">
+                            <button id="deepDropdownBtn"
+                                class="w-full flex items-center justify-between px-4 py-2 text-sm text-brandDark hover:text-brandOrange hover:bg-gray-50 transition-colors cursor-pointer group">
+                                Deep Drop Down
+                                <svg class="w-4 h-4 group-hover:text-brandOrange" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 5l7 7-7 7"></path>
+                                </svg>
+                            </button>
+
+                            <div id="deepDropdownMenu"
+                                class="absolute left-full top-0 ml-0 w-48 bg-white shadow-lg border border-gray-100 rounded-md py-2 opacity-0 invisible transition-all duration-300 transform -translate-x-2 z-50">
+                                <a href="#"
+                                    class="block px-4 py-2 text-sm text-brandDark hover:text-brandOrange hover:bg-gray-50">Deep
+                                    Drop Down 1</a>
+                                <a href="#"
+                                    class="block px-4 py-2 text-sm text-brandDark hover:text-brandOrange hover:bg-gray-50">Deep
+                                    Drop Down 2</a>
+                                <a href="#"
+                                    class="block px-4 py-2 text-sm text-brandDark hover:text-brandOrange hover:bg-gray-50">Deep
+                                    Drop Down 3</a>
+                                <a href="#"
+                                    class="block px-4 py-2 text-sm text-brandDark hover:text-brandOrange hover:bg-gray-50">Deep
+                                    Drop Down 4</a>
+                                <a href="#"
+                                    class="block px-4 py-2 text-sm text-brandDark hover:text-brandOrange hover:bg-gray-50">Deep
+                                    Drop Down 5</a>
+                            </div>
+                        </div>
+
+                        <a href="#"
+                            class="block px-4 py-2 text-sm text-brandDark hover:text-brandOrange hover:bg-gray-50">Drop
+                            Down 2</a>
+                        <a href="#"
+                            class="block px-4 py-2 text-sm text-brandDark hover:text-brandOrange hover:bg-gray-50">Drop
+                            Down 3</a>
+                        <a href="#"
+                            class="block px-4 py-2 text-sm text-brandDark hover:text-brandOrange hover:bg-gray-50">Drop
+                            Down 4</a>
+                    </div>
+
+                </div>
+
+                <a href="#contact" class="hover:text-brandOrange transition-colors">Contact</a>
+
+                <a href="#about"
+                    class="bg-brandOrange text-white px-6 py-2 rounded-full hover:bg-brandOrangeHover transition-colors shadow-md">
+                    Get Started
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="bg-brandBg min-h-[calc(100vh-80px)] flex items-center">
+        <div class="container mx-auto px-6 py-16 max-w-7xl flex flex-col md:flex-row items-center justify-between">
+
+            <div class="md:w-1/2 mb-12 md:mb-0 pr-0 md:pr-12">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 text-brandDark leading-tight">
+                    Bettter digital experience with Ninestars
+                </h1>
+                <p class="text-lg md:text-xl text-brandGray mb-8 font-light">
+                    We are team of talented designers making websites with Tailwind
+                </p>
+                <a href="#"
+                    class="inline-block bg-brandOrange text-white px-8 py-3 rounded-md hover:bg-brandOrangeHover transition-colors shadow-lg font-medium">
+                    Get Started
+                </a>
+            </div>
+
+            <div class="md:w-1/2 flex justify-center lg:justify-end">
+                <div class="w-full max-w-lg">
+                    <img src="assets/images/hero-img.svg" alt="Hero Illustration"
+                        class="w-full h-auto object-contain opacity-0 animate-float" onload="this.style.opacity=1"
+                        onerror="this.src='https://via.placeholder.com/600x450/fef8f5/a08f86?text=Insert+Hero+Illustration'" />
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="about" class="py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-7xl flex flex-col md:flex-row items-center gap-16">
+
+            <div class="md:w-1/2 flex justify-center transition-transform duration-500 hover:scale-105">
+                <img src="assets/images/about-img.svg" alt="About Us" class="w-full max-w-lg h-auto object-contain"
+                    onerror="this.src='https://via.placeholder.com/600x400/fef8f5/a08f86?text=Insert+About+Illustration'" />
+            </div>
+
+            <div class="md:w-1/2">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-brandDark">
+                    Voluptatem dignissimos provident quasi
+                </h2>
+                <p class="text-xs md:text-xs text-brandGray mb-6 font-light">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua.
+                </p>
+                <div class="flex flex-row gap-6 w-full mt-8">
+
+                    <div class="flex flex-col w-1/2">
+                        <svg class="w-10 h-10 text-brandOrange mb-4" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10l6 6v10a2 2 0 01-2 2z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M16 6v6h6M8 10h4M8 14h8M8 18h8"></path>
+                        </svg>
+                        <h4 class="font-bold text-[18px] text-brandDark mb-2">Corporis voluptates sit</h4>
+                        <p class="text-[14px] text-brandGray leading-relaxed">
+                            Consequuntur sunt aut quasi enim aliquam quae harum pariatur laboris nisi ut aliquip
+                        </p>
+                    </div>
+
+                    <div class="flex flex-col w-1/2">
+                        <svg class="w-10 h-10 text-brandOrange mb-4" fill="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 2.053l-9.5 5.5v11l9.5 5.5 9.5-5.5v-11l-9.5-5.5zm0 2.311l6.602 3.822-6.602 3.822-6.602-3.822L12 4.364zm-1 15.225l-6.5-3.763v-7.242l6.5 3.762v7.243zm2 0v-7.243l6.5-3.762v7.242l-6.5 3.763z">
+                            </path>
+                        </svg>
+                        <h4 class="font-bold text-[18px] text-brandDark mb-2">Ullamco laboris nisi</h4>
+                        <p class="text-[14px] text-brandGray leading-relaxed">
+                            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+
+    <section id="services" class="py-24 bg-brandBg">
+        <div class="container mx-auto px-6 max-w-7xl">
+
+            <div class="text-center mb-16">
+                <p class="text-brandGray font-medium uppercase tracking-widest text-[13px] mb-2">
+                    Services
+                </p>
+                <h2 class="text-3xl lg:text-4xl font-bold text-brandDark mb-4">
+                    Check out the great services we offer
+                </h2>
+                <div class="w-12 h-1 bg-brandOrange mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <div
+                    class="bg-white p-10 rounded-xl shadow-[0_5px_20px_rgba(0,0,0,0.05)] text-center hover:shadow-[0_10px_30px_rgba(0,0,0,0.1)] hover:-translate-y-2 transition-all duration-300 border-b-4 border-b-transparent hover:border-b-brandOrange">
+                    <div class="text-brandOrange flex justify-center mb-5">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h4 class="font-bold text-lg text-brandDark mb-4">Lorem Ipsum</h4>
+                    <p class="text-[14px] text-brandGray leading-relaxed">
+                        Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati
+                        cupiditate
+                    </p>
+                </div>
+
+                <div
+                    class="bg-white p-10 rounded-xl shadow-[0_5px_20px_rgba(0,0,0,0.05)] text-center hover:shadow-[0_10px_30px_rgba(0,0,0,0.1)] hover:-translate-y-2 transition-all duration-300 border-b-4 border-b-transparent hover:border-b-brandOrange">
+                    <div class="text-brandOrange flex justify-center mb-5">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h4 class="font-bold text-lg text-brandDark mb-4">Sed ut perspiciatis</h4>
+                    <p class="text-[14px] text-brandGray leading-relaxed">
+                        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                    </p>
+                </div>
+
+                <div
+                    class="bg-white p-10 rounded-xl shadow-[0_5px_20px_rgba(0,0,0,0.05)] text-center hover:shadow-[0_10px_30px_rgba(0,0,0,0.1)] hover:-translate-y-2 transition-all duration-300 border-b-4 border-b-transparent hover:border-b-brandOrange">
+                    <div class="text-brandOrange flex justify-center mb-5">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="font-bold text-lg text-brandDark mb-4">Magni Dolores</h4>
+                    <p class="text-[14px] text-brandGray leading-relaxed">
+                        Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim
+                    </p>
+                </div>
+
+                <div
+                    class="bg-white p-10 rounded-xl shadow-[0_5px_20px_rgba(0,0,0,0.05)] text-center hover:shadow-[0_10px_30px_rgba(0,0,0,0.1)] hover:-translate-y-2 transition-all duration-300 border-b-4 border-b-transparent hover:border-b-brandOrange">
+                    <div class="text-brandOrange flex justify-center mb-5">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9">
+                            </path>
+                        </svg>
+                    </div>
+                    <h4 class="font-bold text-lg text-brandDark mb-4">Nemo Enim</h4>
+                    <p class="text-[14px] text-brandGray leading-relaxed">
+                        At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white" id="portfolio">
+        <div class="container mx-auto px-6 max-w-7xl">
+
+            <div class="text-center mb-10">
+                <p class="text-brandGray font-medium uppercase tracking-widest text-[13px] mb-2">
+                    Portfolio
+                </p>
+                <h2 class="text-3xl lg:text-4xl font-bold text-brandDark">
+                    Check out our beautiful products
+                </h2>
+                <div class="w-12 h-1 bg-brandOrange mx-auto mt-4"></div>
+            </div>
+
+            <div class="flex justify-center flex-wrap gap-x-8 gap-y-4 mb-12">
+                <button class="filter-btn text-brandOrange font-medium transition-colors cursor-pointer"
+                    data-filter="*">All</button>
+                <button
+                    class="filter-btn text-brandDark hover:text-brandOrange font-medium transition-colors cursor-pointer"
+                    data-filter=".filter-app">App</button>
+                <button
+                    class="filter-btn text-brandDark hover:text-brandOrange font-medium transition-colors cursor-pointer"
+                    data-filter=".filter-card">Card</button>
+                <button
+                    class="filter-btn text-brandDark hover:text-brandOrange font-medium transition-colors cursor-pointer"
+                    data-filter=".filter-web">Web</button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolio-grid transition-all duration-500">
+
+                <div class="portfolio-item filter-app rounded-lg overflow-hidden relative group cursor-pointer">
+                    <img src="assets/images/portfolio/portfolio-1.jpg" alt="Product 1"
+                        class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-brandDark/80 p-6 flex flex-col justify-between text-white translate-x-full transition-transform duration-500 ease-in-out group-hover:translate-x-0">
+                        <div class="flex-1 flex items-center justify-center gap-3">
+                            <button
+                                class="bg-brandOrange text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-brandOrangeHover transition-colors flex items-center gap-2 shadow-lg">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z">
+                                    </path>
+                                </svg>
+                                Add
+                            </button>
+                            <button
+                                class="bg-white/10 text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-white/20 transition-colors border border-white/20">View</button>
+                        </div>
+                        <div class="mt-auto">
+                            <h4 class="font-bold text-lg mb-0.5">App Product 1</h4>
+                            <p class="text-xs font-medium uppercase tracking-widest text-brandOrange">App</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item filter-web rounded-lg overflow-hidden relative group cursor-pointer transition-all duration-500">
+                    <img src="assets/images/portfolio/portfolio-2.jpg" alt="Product 2"
+                        class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-brandDark/80 p-6 flex flex-col justify-between text-white translate-x-full transition-transform duration-500 ease-in-out group-hover:translate-x-0">
+                        <div class="flex-1 flex items-center justify-center gap-3">
+                            <button
+                                class="bg-brandOrange text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-brandOrangeHover transition-colors flex items-center gap-2 shadow-lg">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z">
+                                    </path>
+                                </svg>
+                                Add
+                            </button>
+                            <button
+                                class="bg-white/10 text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-white/20 transition-colors border border-white/20">View</button>
+                        </div>
+                        <div class="mt-auto">
+                            <h4 class="font-bold text-lg mb-0.5">Web Product 1</h4>
+                            <p class="text-xs font-medium uppercase tracking-widest text-brandOrange">Web</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item filter-app rounded-lg overflow-hidden relative group cursor-pointer transition-all duration-500">
+                    <img src="assets/images/portfolio/portfolio-3.jpg" alt="Product 3"
+                        class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-brandDark/80 p-6 flex flex-col justify-between text-white translate-x-full transition-transform duration-500 ease-in-out group-hover:translate-x-0">
+                        <div class="flex-1 flex items-center justify-center gap-3">
+                            <button
+                                class="bg-brandOrange text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-brandOrangeHover transition-colors flex items-center gap-2 shadow-lg">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z">
+                                    </path>
+                                </svg>
+                                Add
+                            </button>
+                            <button
+                                class="bg-white/10 text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-white/20 transition-colors border border-white/20">View</button>
+                        </div>
+                        <div class="mt-auto">
+                            <h4 class="font-bold text-lg mb-0.5">App Product 2</h4>
+                            <p class="text-xs font-medium uppercase tracking-widest text-brandOrange">App</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item filter-card rounded-lg overflow-hidden relative group cursor-pointer transition-all duration-500">
+                    <img src="assets/images/portfolio/portfolio-4.jpg" alt="Product 4"
+                        class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-brandDark/80 p-6 flex flex-col justify-between text-white translate-x-full transition-transform duration-500 ease-in-out group-hover:translate-x-0">
+                        <div class="flex-1 flex items-center justify-center gap-3">
+                            <button
+                                class="bg-brandOrange text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-brandOrangeHover transition-colors flex items-center gap-2 shadow-lg">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z">
+                                    </path>
+                                </svg>
+                                Add
+                            </button>
+                            <button
+                                class="bg-white/10 text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-white/20 transition-colors border border-white/20">View</button>
+                        </div>
+                        <div class="mt-auto">
+                            <h4 class="font-bold text-lg mb-0.5">Card Product 1</h4>
+                            <p class="text-xs font-medium uppercase tracking-widest text-brandOrange">Card</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item filter-web rounded-lg overflow-hidden relative group cursor-pointer transition-all duration-500">
+                    <img src="assets/images/portfolio/portfolio-5.jpg" alt="Product 5"
+                        class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-brandDark/80 p-6 flex flex-col justify-between text-white translate-x-full transition-transform duration-500 ease-in-out group-hover:translate-x-0">
+                        <div class="flex-1 flex items-center justify-center gap-3">
+                            <button
+                                class="bg-brandOrange text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-brandOrangeHover transition-colors flex items-center gap-2 shadow-lg">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z">
+                                    </path>
+                                </svg>
+                                Add
+                            </button>
+                            <button
+                                class="bg-white/10 text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-white/20 transition-colors border border-white/20">View</button>
+                        </div>
+                        <div class="mt-auto">
+                            <h4 class="font-bold text-lg mb-0.5">Web Product 2</h4>
+                            <p class="text-xs font-medium uppercase tracking-widest text-brandOrange">Web</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item filter-app rounded-lg overflow-hidden relative group cursor-pointer transition-all duration-500">
+                    <img src="assets/images/portfolio/portfolio-6.jpg" alt="Product 6"
+                        class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-brandDark/80 p-6 flex flex-col justify-between text-white translate-x-full transition-transform duration-500 ease-in-out group-hover:translate-x-0">
+                        <div class="flex-1 flex items-center justify-center gap-3">
+                            <button
+                                class="bg-brandOrange text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-brandOrangeHover transition-colors flex items-center gap-2 shadow-lg">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z">
+                                    </path>
+                                </svg>
+                                Add
+                            </button>
+                            <button
+                                class="bg-white/10 text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-white/20 transition-colors border border-white/20">View</button>
+                        </div>
+                        <div class="mt-auto">
+                            <h4 class="font-bold text-lg mb-0.5">App Product 3</h4>
+                            <p class="text-xs font-medium uppercase tracking-widest text-brandOrange">App</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item filter-card rounded-lg overflow-hidden relative group cursor-pointer transition-all duration-500">
+                    <img src="assets/images/portfolio/portfolio-7.jpg" alt="Product 7"
+                        class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-brandDark/80 p-6 flex flex-col justify-between text-white translate-x-full transition-transform duration-500 ease-in-out group-hover:translate-x-0">
+                        <div class="flex-1 flex items-center justify-center gap-3">
+                            <button
+                                class="bg-brandOrange text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-brandOrangeHover transition-colors flex items-center gap-2 shadow-lg">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z">
+                                    </path>
+                                </svg>
+                                Add
+                            </button>
+                            <button
+                                class="bg-white/10 text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-white/20 transition-colors border border-white/20">View</button>
+                        </div>
+                        <div class="mt-auto">
+                            <h4 class="font-bold text-lg mb-0.5">Card Product 2</h4>
+                            <p class="text-xs font-medium uppercase tracking-widest text-brandOrange">Card</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item filter-card rounded-lg overflow-hidden relative group cursor-pointer transition-all duration-500">
+                    <img src="assets/images/portfolio/portfolio-8.jpg" alt="Product 8"
+                        class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-brandDark/80 p-6 flex flex-col justify-between text-white translate-x-full transition-transform duration-500 ease-in-out group-hover:translate-x-0">
+                        <div class="flex-1 flex items-center justify-center gap-3">
+                            <button
+                                class="bg-brandOrange text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-brandOrangeHover transition-colors flex items-center gap-2 shadow-lg">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z">
+                                    </path>
+                                </svg>
+                                Add
+                            </button>
+                            <button
+                                class="bg-white/10 text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-white/20 transition-colors border border-white/20">View</button>
+                        </div>
+                        <div class="mt-auto">
+                            <h4 class="font-bold text-lg mb-0.5">Card Product 3</h4>
+                            <p class="text-xs font-medium uppercase tracking-widest text-brandOrange">Card</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item filter-web rounded-lg overflow-hidden relative group cursor-pointer transition-all duration-500">
+                    <img src="assets/images/portfolio/portfolio-9.jpg" alt="Product 9"
+                        class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-brandDark/80 p-6 flex flex-col justify-between text-white translate-x-full transition-transform duration-500 ease-in-out group-hover:translate-x-0">
+                        <div class="flex-1 flex items-center justify-center gap-3">
+                            <button
+                                class="bg-brandOrange text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-brandOrangeHover transition-colors flex items-center gap-2 shadow-lg">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z">
+                                    </path>
+                                </svg>
+                                Add
+                            </button>
+                            <button
+                                class="bg-white/10 text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-white/20 transition-colors border border-white/20">View</button>
+                        </div>
+                        <div class="mt-auto">
+                            <h4 class="font-bold text-lg mb-0.5">Web Product 3</h4>
+                            <p class="text-xs font-medium uppercase tracking-widest text-brandOrange">Web</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <section class="py-24 bg-brandBg" id="faq">
+        <div class="container mx-auto px-6 max-w-4xl">
+
+            <div class="text-center mb-12">
+                <p class="text-brandGray font-medium uppercase tracking-widest text-[13px] mb-2">
+                    F.A.Q
+                </p>
+                <h2 class="text-3xl lg:text-4xl font-bold text-brandDark mb-4">
+                    Frequently Asked Questions
+                </h2>
+                <div class="w-12 h-1 bg-brandOrange mx-auto"></div>
+            </div>
+
+            <div class="border-t border-gray-200">
+
+                <details class="group border-b border-gray-200 [&_summary::-webkit-details-marker]:hidden">
+
+                    <summary class="flex items-center gap-3 py-5 cursor-pointer list-none outline-none">
+                        <svg class="w-4 h-4 flex-shrink-0 text-brandDark group-hover:text-brandOrange group-open:text-brandOrange group-open:rotate-180 transition-all duration-300"
+                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+
+                        <span
+                            class="text-[16px] font-medium text-brandDark group-hover:text-brandOrange group-open:text-brandOrange transition-colors">
+                            Non consectetur a erat nam at lectus urna duis?
+                        </span>
+                    </summary>
+
+                    <div class="pb-6 pl-7 text-[15px] text-brandGray leading-relaxed">
+                        Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id volutpat lacus laoreet non
+                        curabitur gravida. Venenatis lectus magna fringilla urna porttitor rhoncus dolor purus non.
+                    </div>
+                </details>
+
+                <details class="group border-b border-gray-200 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex items-center gap-3 py-5 cursor-pointer list-none outline-none">
+                        <svg class="w-4 h-4 flex-shrink-0 text-brandDark group-hover:text-brandOrange group-open:text-brandOrange group-open:rotate-180 transition-all duration-300"
+                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                        <span
+                            class="text-[16px] font-medium text-brandDark group-hover:text-brandOrange group-open:text-brandOrange transition-colors">
+                            Feugiat scelerisque varius morbi enim nunc faucibus a pellentesque?
+                        </span>
+                    </summary>
+                    <div class="pb-6 pl-7 text-[15px] text-brandGray leading-relaxed">
+                        Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum velit
+                        laoreet id donec ultrices. Fringilla phasellus faucibus scelerisque eleifend donec pretium.
+                    </div>
+                </details>
+
+                <details class="group border-b border-gray-200 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex items-center gap-3 py-5 cursor-pointer list-none outline-none">
+                        <svg class="w-4 h-4 flex-shrink-0 text-brandDark group-hover:text-brandOrange group-open:text-brandOrange group-open:rotate-180 transition-all duration-300"
+                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                        <span
+                            class="text-[16px] font-medium text-brandDark group-hover:text-brandOrange group-open:text-brandOrange transition-colors">
+                            Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi?
+                        </span>
+                    </summary>
+                    <div class="pb-6 pl-7 text-[15px] text-brandGray leading-relaxed">
+                        Eleifend mi in nulla posuere sollicitudin aliquam ultrices sagittis orci. Faucibus pulvinar
+                        elementum integer enim. Sem nulla pharetra diam sit amet nisl suscipit.
+                    </div>
+                </details>
+
+                <details class="group border-b border-gray-200 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex items-center gap-3 py-5 cursor-pointer list-none outline-none">
+                        <svg class="w-4 h-4 flex-shrink-0 text-brandDark group-hover:text-brandOrange group-open:text-brandOrange group-open:rotate-180 transition-all duration-300"
+                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                        <span
+                            class="text-[16px] font-medium text-brandDark group-hover:text-brandOrange group-open:text-brandOrange transition-colors">
+                            Ac odio tempor orci dapibus. Aliquam eleifend mi in nulla?
+                        </span>
+                    </summary>
+                    <div class="pb-6 pl-7 text-[15px] text-brandGray leading-relaxed">
+                        A diam maecenas sed enim ut sem viverra aliquet. Non tellus orci ac auctor augue mauris augue
+                        neque gravida.
+                    </div>
+                </details>
+
+                <details class="group border-b border-gray-200 [&_summary::-webkit-details-marker]:hidden" open>
+                    <summary class="flex items-center gap-3 py-5 cursor-pointer list-none outline-none">
+                        <svg class="w-4 h-4 flex-shrink-0 text-brandDark group-hover:text-brandOrange group-open:text-brandOrange group-open:rotate-180 transition-all duration-300"
+                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                        <span
+                            class="text-[16px] font-medium text-brandDark group-hover:text-brandOrange group-open:text-brandOrange transition-colors">
+                            Tortor vitae purus faucibus ornare. Varius vel pharetra vel turpis nunc eget lorem dolor?
+                        </span>
+                    </summary>
+                    <div class="pb-6 pl-7 text-[15px] text-brandGray leading-relaxed">
+                        Laoreet sit amet cursus sit amet dictum sit amet justo. Mauris vitae ultricies leo integer
+                        malesuada nunc vel. Tincidunt eget nullam non nisi est sit amet. Turpis nunc eget lorem dolor
+                        sed. Ut venenatis tellus in metus vulputate eu scelerisque. Pellentesque diam volutpat commodo
+                        sed egestas egestas fringilla phasellus faucibus. Nibh tellus molestie nunc non blandit massa
+                        enim nec.
+                    </div>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="py-24 bg-white" id="team">
+        <div class="container mx-auto px-6 max-w-7xl">
+
+            <div class="text-center mb-16">
+                <p class="text-brandGray font-medium uppercase tracking-widest text-[13px] mb-2">Team</p>
+                <h2 class="text-3xl lg:text-4xl font-bold text-brandDark mb-4">Our team is always here to help</h2>
+                <div class="w-12 h-1 bg-brandOrange mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <div class="relative group overflow-hidden rounded-lg shadow-sm">
+                    <img src="assets/images/team/team-1.jpg" alt="Team 1" class="w-full h-auto object-cover">
+
+                    <div
+                        class="absolute top-0 left-0 h-full w-12 bg-black/60 flex flex-col justify-center items-center gap-4 -translate-x-full transition-transform duration-300 ease-in-out group-hover:translate-x-0">
+                        <a href="#" class="text-white hover:text-brandOrange transition-colors"><svg class="w-5 h-5"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                            </svg></a>
+                        <a href="#" class="text-white hover:text-brandOrange transition-colors"><svg class="w-5 h-5"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                            </svg></a>
+                        <a href="#" class="text-white hover:text-brandOrange transition-colors"><svg class="w-5 h-5"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg></a>
+                    </div>
+
+                    <div
+                        class="absolute bottom-0 left-0 w-full p-4 text-center bg-gradient-to-t from-black/80 to-transparent translate-y-full transition-transform duration-300 ease-in-out group-hover:translate-y-0">
+                        <h4 class="font-bold text-white text-lg">Walter White</h4>
+                        <p class="text-sm font-medium text-brandOrange">Chief Executive Officer</p>
+                    </div>
+                </div>
+
+                <div class="relative group overflow-hidden rounded-lg shadow-sm">
+                    <img src="assets/images/team/team-2.jpg" alt="Team 2" class="w-full h-auto object-cover">
+                    <div
+                        class="absolute top-0 left-0 h-full w-12 bg-black/60 flex flex-col justify-center items-center gap-4 -translate-x-full transition-transform duration-300 ease-in-out group-hover:translate-x-0">
+                        <a href="#" class="text-white hover:text-brandOrange transition-colors"><svg class="w-5 h-5"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                            </svg></a>
+                        <a href="#" class="text-white hover:text-brandOrange transition-colors"><svg class="w-5 h-5"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                            </svg></a>
+                        <a href="#" class="text-white hover:text-brandOrange transition-colors"><svg class="w-5 h-5"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg></a>
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 w-full p-4 text-center bg-gradient-to-t from-black/80 to-transparent translate-y-full transition-transform duration-300 ease-in-out group-hover:translate-y-0">
+                        <h4 class="font-bold text-white text-lg">Sarah Jhonson</h4>
+                        <p class="text-sm font-medium text-brandOrange">Product Manager</p>
+                    </div>
+                </div>
+
+                <div class="relative group overflow-hidden rounded-lg shadow-sm">
+                    <img src="assets/images/team/team-3.jpg" alt="Team 3" class="w-full h-auto object-cover">
+                    <div
+                        class="absolute top-0 left-0 h-full w-12 bg-black/60 flex flex-col justify-center items-center gap-4 -translate-x-full transition-transform duration-300 ease-in-out group-hover:translate-x-0">
+                        <a href="#" class="text-white hover:text-brandOrange transition-colors"><svg class="w-5 h-5"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                            </svg></a>
+                        <a href="#" class="text-white hover:text-brandOrange transition-colors"><svg class="w-5 h-5"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                            </svg></a>
+                        <a href="#" class="text-white hover:text-brandOrange transition-colors"><svg class="w-5 h-5"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg></a>
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 w-full p-4 text-center bg-gradient-to-t from-black/80 to-transparent translate-y-full transition-transform duration-300 ease-in-out group-hover:translate-y-0">
+                        <h4 class="font-bold text-white text-lg">William Anderson</h4>
+                        <p class="text-sm font-medium text-brandOrange">CTO</p>
+                    </div>
+                </div>
+
+                <div class="relative group overflow-hidden rounded-lg shadow-sm">
+                    <img src="assets/images/team/team-4.jpg" alt="Team 4" class="w-full h-auto object-cover">
+                    <div
+                        class="absolute top-0 left-0 h-full w-12 bg-black/60 flex flex-col justify-center items-center gap-4 -translate-x-full transition-transform duration-300 ease-in-out group-hover:translate-x-0">
+                        <a href="#" class="text-white hover:text-brandOrange transition-colors"><svg class="w-5 h-5"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                            </svg></a>
+                        <a href="#" class="text-white hover:text-brandOrange transition-colors"><svg class="w-5 h-5"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                            </svg></a>
+                        <a href="#" class="text-white hover:text-brandOrange transition-colors"><svg class="w-5 h-5"
+                                fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg></a>
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 w-full p-4 text-center bg-gradient-to-t from-black/80 to-transparent translate-y-full transition-transform duration-300 ease-in-out group-hover:translate-y-0">
+                        <h4 class="font-bold text-white text-lg">Amanda Jepson</h4>
+                        <p class="text-sm font-medium text-brandOrange">Accountant</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-brandBg" id="clients">
+        <div class="container mx-auto px-6 max-w-7xl text-center">
+
+            <div class="mb-12">
+                <p class="text-brandGray font-medium uppercase tracking-widest text-[13px] mb-2">Clients</p>
+                <h2 class="text-3xl lg:text-4xl font-bold text-brandDark mb-4">They trusted us</h2>
+                <div class="w-12 h-1 bg-brandOrange mx-auto"></div>
+            </div>
+
+            <div class="overflow-hidden relative w-full">
+                <div class="flex transition-transform duration-500 ease-out" id="client-track">
+                    <div class="w-1/2 md:w-1/4 lg:w-1/5 flex-shrink-0 flex justify-center items-center px-4">
+                        <img src="assets/images/clients/client-1.png" alt="myob"
+                            class="max-w-full h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-60 hover:opacity-100 cursor-pointer">
+                    </div>
+                    <div class="w-1/2 md:w-1/4 lg:w-1/5 flex-shrink-0 flex justify-center items-center px-4">
+                        <img src="assets/images/clients/client-2.png" alt="belimo"
+                            class="max-w-full h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-60 hover:opacity-100 cursor-pointer">
+                    </div>
+                    <div class="w-1/2 md:w-1/4 lg:w-1/5 flex-shrink-0 flex justify-center items-center px-4">
+                        <img src="assets/images/clients/client-3.png" alt="life groups"
+                            class="max-w-full h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-60 hover:opacity-100 cursor-pointer">
+                    </div>
+                    <div class="w-1/2 md:w-1/4 lg:w-1/5 flex-shrink-0 flex justify-center items-center px-4">
+                        <img src="assets/images/clients/client-4.png" alt="lilly"
+                            class="max-w-full h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-60 hover:opacity-100 cursor-pointer">
+                    </div>
+                    <div class="w-1/2 md:w-1/4 lg:w-1/5 flex-shrink-0 flex justify-center items-center px-4">
+                        <img src="assets/images/clients/client-5.png" alt="citrus"
+                            class="max-w-full h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-60 hover:opacity-100 cursor-pointer">
+                    </div>
+                    <div class="w-1/2 md:w-1/4 lg:w-1/5 flex-shrink-0 flex justify-center items-center px-4">
+                        <img src="assets/images/clients/client-6.png" alt="trustly"
+                            class="max-w-full h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-60 hover:opacity-100 cursor-pointer">
+                    </div>
+                    <div class="w-1/2 md:w-1/4 lg:w-1/5 flex-shrink-0 flex justify-center items-center px-4">
+                        <img src="assets/images/clients/client-7.png" alt="oldendorff"
+                            class="max-w-full h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-60 hover:opacity-100 cursor-pointer">
+                    </div>
+                    <div class="w-1/2 md:w-1/4 lg:w-1/5 flex-shrink-0 flex justify-center items-center px-4">
+                        <img src="assets/images/clients/client-8.png" alt="grabyo"
+                            class="max-w-full h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-60 hover:opacity-100 cursor-pointer">
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex justify-center gap-2 mt-8" id="client-dots">
+                <button class="w-3 h-3 rounded-full border border-brandOrange bg-brandOrange transition-colors"
+                    data-index="0"></button>
+                <button
+                    class="w-3 h-3 rounded-full border border-brandOrange bg-transparent transition-colors hover:bg-brandOrange/50"
+                    data-index="1"></button>
+                <button
+                    class="w-3 h-3 rounded-full border border-brandOrange bg-transparent transition-colors hover:bg-brandOrange/50"
+                    data-index="2"></button>
+                <button
+                    class="w-3 h-3 rounded-full border border-brandOrange bg-transparent transition-colors hover:bg-brandOrange/50"
+                    data-index="3"></button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-24 bg-white" id="contact">
+        <div class="container mx-auto px-6 max-w-7xl">
+
+            <div class="text-center mb-16">
+                <p class="text-brandGray font-medium uppercase tracking-widest text-[13px] mb-2">Contact Us</p>
+                <h2 class="text-3xl lg:text-4xl font-bold text-brandDark mb-4">Contact us to get started</h2>
+                <div class="w-12 h-1 bg-brandOrange mx-auto"></div>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-8">
+
+                <div
+                    class="lg:w-5/12 bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] border-t-[3px] border-b-[3px] border-brandOrange p-8 rounded-xl">
+
+                    <div class="flex gap-4 mb-8">
+                        <div
+                            class="w-12 h-12 rounded-full bg-brandOrange/10 text-brandOrange flex-shrink-0 flex items-center justify-center">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                </path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-brandDark mb-1">Location:</h4>
+                            <p class="text-[14px] text-brandGray leading-relaxed">A108 Adam Street, New York, NY 535022
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 mb-8">
+                        <div
+                            class="w-12 h-12 rounded-full bg-brandOrange/10 text-brandOrange flex-shrink-0 flex items-center justify-center">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-brandDark mb-1">Email:</h4>
+                            <p class="text-[14px] text-brandGray leading-relaxed">info@example.com</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 mb-8">
+                        <div
+                            class="w-12 h-12 rounded-full bg-brandOrange/10 text-brandOrange flex-shrink-0 flex items-center justify-center">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-brandDark mb-1">Call:</h4>
+                            <p class="text-[14px] text-brandGray leading-relaxed">+1 5589 55488 55s</p>
+                        </div>
+                    </div>
+
+                    <div class="w-full h-64 bg-gray-200 rounded-md overflow-hidden">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2219901290355!2d-74.00369368400567!3d40.71312937933185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a23e28c1191%3A0x49f75d3281df052a!2s150%20Park%20Row%2C%20New%20York%2C%20NY%2010007!5e0!3m2!1sen!2sbg!4v1579767901424!5m2!1sen!2sbg"
+                            frameborder="0" style="border:0; width: 100%; height: 100%;" allowfullscreen=""></iframe>
+                    </div>
+                </div>
+
+                <div
+                    class="lg:w-7/12 bg-white shadow-[0_0_30px_rgba(0,0,0,0.05)] border-t-[3px] border-b-[3px] border-brandOrange p-8 rounded-xl">
+                    <form action="#" method="POST" class="h-full flex flex-col">
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="name" class="sr-only">Your Name</label>
+                                <input type="text" id="name" placeholder="Your Name"
+                                    class="w-full px-4 py-3 border border-gray-200 rounded-md focus:outline-none focus:border-brandOrange focus:ring-1 focus:ring-brandOrange transition-colors text-sm text-brandDark">
+                            </div>
+                            <div>
+                                <label for="email" class="sr-only">Your Email</label>
+                                <input type="email" id="email" placeholder="Your Email"
+                                    class="w-full px-4 py-3 border border-gray-200 rounded-md focus:outline-none focus:border-brandOrange focus:ring-1 focus:ring-brandOrange transition-colors text-sm text-brandDark">
+                            </div>
+                        </div>
+
+                        <div class="mb-6">
+                            <label for="subject" class="sr-only">Subject</label>
+                            <input type="text" id="subject" placeholder="Subject"
+                                class="w-full px-4 py-3 border border-gray-200 rounded-md focus:outline-none focus:border-brandOrange focus:ring-1 focus:ring-brandOrange transition-colors text-sm text-brandDark">
+                        </div>
+
+                        <div class="mb-6 flex-grow">
+                            <label for="message" class="sr-only">Message</label>
+                            <textarea id="message" rows="6" placeholder="Message"
+                                class="w-full h-full min-h-[200px] px-4 py-3 border border-gray-200 rounded-md focus:outline-none focus:border-brandOrange focus:ring-1 focus:ring-brandOrange transition-colors text-sm text-brandDark resize-y"></textarea>
+                        </div>
+
+                        <div class="text-center mt-auto">
+                            <button type="submit"
+                                class="bg-brandOrange text-white px-8 py-3 rounded-full hover:bg-brandOrangeHover transition-colors font-medium shadow-md">Send
+                                Message</button>
+                        </div>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <section class="py-16 bg-brandBg text-center border-t border-gray-100">
+        <div class="container mx-auto px-6 max-w-3xl">
+            <h3 class="text-2xl lg:text-3xl font-bold text-brandDark mb-4">Join Our Newsletter</h3>
+            <p class="text-brandGray mb-8 text-[15px]">Tamen quem nulla quae legam multos aute sint culpa legam noster
+                magna</p>
+
+            <form action="#" method="POST"
+                class="flex flex-col sm:flex-row shadow-[0_5px_15px_rgba(0,0,0,0.05)] rounded-full overflow-hidden bg-white max-w-2xl mx-auto">
+                <label for="newsletter" class="sr-only">Enter your email</label>
+                <input type="email" id="newsletter" class="flex-1 px-6 py-3 focus:outline-none text-brandDark text-sm"
+                    placeholder="Enter your email" required>
+                <button type="submit"
+                    class="bg-brandOrange text-white px-8 py-3 font-medium hover:bg-brandOrangeHover transition-colors">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-white pt-16 pb-8 border-t border-gray-100 text-sm">
+        <div class="container mx-auto px-6 max-w-7xl">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+
+                <div>
+                    <h3 class="text-3xl text-brandLightGray font-light tracking-wide mb-6">Ninestars</h3>
+                    <p class="text-brandGray leading-relaxed mb-6">
+                        A108 Adam Street <br>
+                        New York, NY 535022<br>
+                        United States
+                    </p>
+                    <p class="text-brandGray mb-2"><strong class="text-brandDark">Phone:</strong> +1 5589 55488 55</p>
+                    <p class="text-brandGray"><strong class="text-brandDark">Email:</strong> info@example.com</p>
+                </div>
+
+                <div>
+                    <h4 class="text-[16px] font-bold text-brandDark mb-6">Useful Links</h4>
+                    <ul class="flex flex-col gap-4">
+                        <li><a href="#"
+                                class="text-brandGray hover:text-brandOrange transition-colors flex items-center gap-2"><span
+                                    class="text-brandOrange text-[10px]">❯</span> Home</a></li>
+                        <li><a href="#about"
+                                class="text-brandGray hover:text-brandOrange transition-colors flex items-center gap-2"><span
+                                    class="text-brandOrange text-[10px]">❯</span> About us</a></li>
+                        <li><a href="#services"
+                                class="text-brandGray hover:text-brandOrange transition-colors flex items-center gap-2"><span
+                                    class="text-brandOrange text-[10px]">❯</span> Services</a></li>
+                        <li><a href="#"
+                                class="text-brandGray hover:text-brandOrange transition-colors flex items-center gap-2"><span
+                                    class="text-brandOrange text-[10px]">❯</span> Terms of service</a></li>
+                        <li><a href="#"
+                                class="text-brandGray hover:text-brandOrange transition-colors flex items-center gap-2"><span
+                                    class="text-brandOrange text-[10px]">❯</span> Privacy policy</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-[16px] font-bold text-brandDark mb-6">Our Services</h4>
+                    <ul class="flex flex-col gap-4">
+                        <li><a href="#"
+                                class="text-brandGray hover:text-brandOrange transition-colors flex items-center gap-2"><span
+                                    class="text-brandOrange text-[10px]">❯</span> Web Design</a></li>
+                        <li><a href="#"
+                                class="text-brandGray hover:text-brandOrange transition-colors flex items-center gap-2"><span
+                                    class="text-brandOrange text-[10px]">❯</span> Web Development</a></li>
+                        <li><a href="#"
+                                class="text-brandGray hover:text-brandOrange transition-colors flex items-center gap-2"><span
+                                    class="text-brandOrange text-[10px]">❯</span> Product Management</a></li>
+                        <li><a href="#"
+                                class="text-brandGray hover:text-brandOrange transition-colors flex items-center gap-2"><span
+                                    class="text-brandOrange text-[10px]">❯</span> Marketing</a></li>
+                        <li><a href="#"
+                                class="text-brandGray hover:text-brandOrange transition-colors flex items-center gap-2"><span
+                                    class="text-brandOrange text-[10px]">❯</span> Graphic Design</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-[16px] font-bold text-brandDark mb-6">Our Social Networks</h4>
+                    <p class="text-brandGray leading-relaxed mb-6">Cras fermentum odio eu feugiat lide par naso tierra
+                        videa magna derita valies</p>
+                    <div class="flex gap-2">
+                        <a href="#"
+                            class="w-9 h-9 rounded-full bg-brandOrange text-white flex items-center justify-center hover:bg-brandOrangeHover transition-colors"><svg
+                                class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                            </svg></a>
+                        <a href="#"
+                            class="w-9 h-9 rounded-full bg-brandOrange text-white flex items-center justify-center hover:bg-brandOrangeHover transition-colors"><svg
+                                class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                            </svg></a>
+                        <a href="#"
+                            class="w-9 h-9 rounded-full bg-brandOrange text-white flex items-center justify-center hover:bg-brandOrangeHover transition-colors"><svg
+                                class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg></a>
+                        <a href="#"
+                            class="w-9 h-9 rounded-full bg-brandOrange text-white flex items-center justify-center hover:bg-brandOrangeHover transition-colors"><svg
+                                class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="bg-brandBg py-6 mt-4">
+            <div
+                class="container mx-auto px-6 max-w-7xl flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
+                <div class="text-brandDark">
+                    © Copyright <strong class="font-bold">Ninestars</strong>. All Rights Reserved
+                </div>
+                <div class="text-brandDark">
+                    Designed with <span class="text-brandOrange font-medium hover:underline cursor-pointer">Tailwind
+                        CSS</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollTopBtn"
+        class="fixed bottom-6 right-6 bg-brandOrange text-white w-10 h-10 rounded shadow-lg flex items-center justify-center hover:bg-brandOrangeHover transition-all duration-300 opacity-0 invisible z-50 cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path>
+        </svg>
+    </button>
+
+
+
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
